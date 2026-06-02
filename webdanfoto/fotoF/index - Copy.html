@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M. Novely | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Background Animasi */
+body::before{
+    content:"";
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:#00ffff;
+    border-radius:50%;
+    filter:blur(250px);
+    top:-250px;
+    left:-250px;
+    opacity:.25;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:700px;
+    height:700px;
+    background:#8b5cf6;
+    border-radius:50%;
+    filter:blur(250px);
+    bottom:-250px;
+    right:-250px;
+    opacity:.25;
+    z-index:-1;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:75px;
+    font-weight:800;
+    background:linear-gradient(90deg,#00ffff,#7c3aed);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-content p{
+    margin-top:15px;
+    font-size:22px;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    background:linear-gradient(90deg,#00c6ff,#7c3aed);
+    transition:.4s;
+    font-weight:600;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px #00ffff;
+}
+
+/* Section */
+section{
+    padding:100px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+    color:#00ffff;
+}
+
+/* About */
+.about{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.photo{
+    width:300px;
+    height:300px;
+    border-radius:30px;
+    overflow:hidden;
+    border:4px solid #00ffff;
+    box-shadow:0 0 40px rgba(0,255,255,.5);
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.about-text{
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:25px;
+    backdrop-filter:blur(10px);
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,.1);
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(0,255,255,.4);
+}
+
+.card h3{
+    color:#00ffff;
+    margin-bottom:10px;
+}
+
+/* Skills */
+.skill{
+    margin-bottom:25px;
+}
+
+.skill-name{
+    margin-bottom:10px;
+}
+
+.bar{
+    height:15px;
+    background:#1e293b;
+    border-radius:50px;
+    overflow:hidden;
+}
+
+.fill{
+    height:100%;
+    border-radius:50px;
+    background:linear-gradient(90deg,#00ffff,#7c3aed);
+}
+
+.s90{width:90%;}
+.s85{width:85%;}
+.s80{width:80%;}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:40px;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:50px;
+}
+
+.about{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.photo{
+    margin:auto;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-content">
+<h1>M. NOVELY</h1>
+<p>⚽ Futsal Player • 🎓 Student • 🚀 Dream Big</p>
+
+<a href="#profil" class="btn">
+Lihat Profil
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="profil">
+
+<h2 class="title">Tentang Saya</h2>
+
+<div class="about">
+
+<div class="photo">
+<img src="fotoF/WhatsApp Image 2026-06-02 at 12.00.52.jpeg">
+</div>
+
+<div class="about-text">
+
+<h2>Halo, Saya M. Novely 👋</h2>
+
+<br>
+
+<p>
+Saya adalah seorang pelajar yang memiliki hobi bermain futsal.
+Saya menyukai olahraga, tantangan baru, dan selalu berusaha
+mengembangkan kemampuan diri untuk mencapai cita-cita yang lebih tinggi.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DATA DIRI -->
+<section>
+
+<h2 class="title">Data Diri</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>👤 Nama</h3>
+<p>M. Novely</p>
+</div>
+
+<div class="card">
+<h3>⚽ Hobi</h3>
+<p>Bermain Futsal</p>
+</div>
+
+<div class="card">
+<h3>🎂 Tanggal Lahir</h3>
+<p>22 November 2008</p>
+</div>
+
+<div class="card">
+<h3>🎯 Motto</h3>
+<p>Pantang menyerah dan terus berkembang.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILL -->
+<section>
+
+<h2 class="title">Kemampuan</h2>
+
+<div class="skill">
+<div class="skill-name">Futsal</div>
+<div class="bar"><div class="fill s90"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Kerja Sama Tim</div>
+<div class="bar"><div class="fill s85"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Disiplin</div>
+<div class="bar"><div class="fill s80"></div></div>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 | Website Personal M. Novely
+</footer>
+
+</body>
+</html>
